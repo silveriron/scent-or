@@ -4,7 +4,7 @@
 
 A heterogeneous knowledge distillation (KD) framework for computational deorphanization of odorant receptors (ORs). ScentOR bridges gradient boosting (GB)-based teacher models with neural network (NN)-based student models using bidirectional gated cross-attention, achieving robust odorant ligand–OR protein interaction prediction from 1D sequence-based embeddings without explicit 3D structural input.
 
-> **Paper**: Kim, E. C.; Jung, Y. ScentOR: Semantic-Only Heterogeneous Knowledge Distillation for Odorant Receptor Deorphanization. *J. Chem. Inf. Model.* **2026**, in press.
+> **Paper**: Kim, E. C.; Jung, Y. ScentOR: Semantic-Only Heterogeneous Knowledge Distillation for Odorant Receptor Deorphanization. *J. Chem. Inf. Model.* **2026**, *66*, 15033–15051.
 
 ## Overview
 
@@ -520,7 +520,9 @@ If you use ScentOR in your research, please cite:
   title={{ScentOR}: Semantic-Only Heterogeneous Knowledge Distillation for Odorant Receptor Deorphanization},
   author={Kim, Eun Cheol and Jung, YounJoon},
   journal={Journal of Chemical Information and Modeling},
+  volume={66},
+  number={23},
+  pages={15033-15051},
   year={2026},
-  note={In press}
 }
 ```
